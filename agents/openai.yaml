@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Grill"
+  short_description: "Batch questions that turn vague ideas into design docs"
+  default_prompt: "Use $design-grill to pressure-test my idea, ask grouped optioned questions, and capture the final design."
